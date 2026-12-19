@@ -12,7 +12,7 @@ $r1 = @'
 [IO.File]::WriteAllText("C:\CobaltManager\README.md", $r1.TrimStart("`r","`n"), $utf8)
 Write-Host "[OK] 1 / 10" -ForegroundColor Cyan
 $r2 = @'
-[![Release](https://shields.io)]((https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version))
+[![Release](https://shields.io)]([(https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version))
 [![Playbook](https://shields.io)](https://github.com)
 [![Token](https://shields.io)](https://github.com)
 [![OS](https://shields.io)](https://github.com)

@@ -4,7 +4,7 @@ Lightweight Windows 10/11 kernel tuning utility and `.lbax` playbook deployment 
 
 ## Downloads
 - **Application**: [CobaltManager.exe (Release CBL1.3version)]([https://github.com](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
-- **Playbook Package**: [Cobalt_Playbook_v1.3.lbax](https://github.com)
+- **Playbook Package**: [Cobalt_Playbook_v1.3.lbax]([https://github.com](https://github.com/r498862-del/CobaltManager/releases/tag/Cobalt_Playbook.lbax)
 - **Website**: [Project Page](https://github.io)
 
 ## How It Works

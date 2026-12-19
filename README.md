@@ -3,7 +3,7 @@
 Lightweight Windows 10/11 kernel tuning utility and `.lbax` playbook deployment tool written in C++20 and Win32.
 
 ## Downloads
-- **Application**: [CobaltManager.exe (Release CBL1.3version)](https://github.com)
+- **Application**: [CobaltManager.exe (Release CBL1.3version)]([https://github.com](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
 - **Playbook Package**: [Cobalt_Playbook_v1.3.lbax](https://github.com)
 - **Website**: [Project Page](https://github.io)
 

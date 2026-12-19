@@ -1,4 +1,4 @@
-# CobaltManager v1.3
+# CobaltManager
 
 Lightweight Windows 10/11 kernel tuning utility and `.lbax` playbook deployment tool written in C++20 and Win32.
 

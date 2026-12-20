@@ -3,7 +3,7 @@
 Native C++20/Win32 kernel optimization engine and dynamic `.lbax` playbook deployer for Windows 10 and Windows 11 (including 26H2).
 
 ## Downloads
-- **Application**: [CobaltManager.exe (Release CBL1.4version)](https://github.com)
+- **Application**: [CobaltManager.exe (Release CBL1.4version)](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
 - **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com)
 - **Website**: [Official Project Page](https://github.io)
 

@@ -4,8 +4,8 @@ Native C++20/Win32 kernel optimization engine and dynamic `.lbax` playbook deplo
 
 ## Downloads
 - **Application**: [CobaltManager.exe (Release CBL1.4version)](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
-- **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com)
-- **Website**: [Official Project Page](https://github.io)
+- **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com/r498862-del/CobaltManager/releases/tag/Cobalt_Playbook.lbax)
+- **Website**: [Official Project Page](https://symphonious-blini-e7e6da.netlify.app/)
 
 ## What's New in v1.4
 - **UI Settings Panel (`⚙`)**: Top-left settings menu allowing instant theme switching (**Cobalt**, **Obsidian**, **Arctic**) and toggling 60 FPS animations and stage transitions.

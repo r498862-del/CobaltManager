@@ -1,27 +1,28 @@
-# CobaltManager
+# CobaltManager v1.4
 
-Lightweight Windows 10/11 kernel tuning utility and `.lbax` playbook deployment tool written in C++20 and Win32.
+Native C++20/Win32 kernel optimization engine and dynamic `.lbax` playbook deployer for Windows 10 and Windows 11 (including 26H2).
 
 ## Downloads
-- **Application**: [CobaltManager.exe (Release CBL1.3version)]([https://github.com](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
-- **Playbook Package**: [Cobalt_Playbook_v1.3.lbax]([https://github.com](https://github.com/r498862-del/CobaltManager/releases/tag/Cobalt_Playbook.lbax)
-- **Website**: [Project Page](https://github.io)
+- **Application**: [CobaltManager.exe (Release CBL1.4version)](https://github.com)
+- **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com)
+- **Website**: [Official Project Page](https://github.io)
 
-## How It Works
-CobaltManager reads tweaks, profiles, and desktop themes directly from `.lbax` packages and applies them with `TrustedInstaller` privileges in five sequential steps:
-1. **Load Playbook** — Select a local `.lbax` package from disk.
-2. **Select Preset** — Pick a base profile (`Esports Zero-Latency`, `Competitive Pro`, or `Balanced Kernel`).
-3. **Custom Tweaks** — Review or toggle individual kernel parameters unlocked after Step 2.
-4. **Deploy** — Apply registry settings, power plans, and themes automatically.
-5. **Complete** — Restart Windows to finalize kernel changes.
+## What's New in v1.4
+- **UI Settings Panel (`⚙`)**: Top-left settings menu allowing instant theme switching (**Cobalt**, **Obsidian**, **Arctic**) and toggling 60 FPS animations and stage transitions.
+- **59 Kernel & Esports Optimizations**: Expanded `.lbax` database adding PCIe GPU & USB xHCI MSI Mode, `GlobalTimerResolutionRequests=1` (0.5ms–1.0ms timer), `CSRSS` High Priority, `C-States` disable, and `LLMNR`/`NetBIOS` removal.
+- **Authentic Esports Pro Profile**: `01. ESPORTS PRO (FACEIT / LAN)` selectively applies tournament-safe tweaks while preserving compatibility with kernel anti-cheats (FACEIT AC / Vanguard).
+- **2K Playbook Wallpaper (`2560×1440`)**: Embedded high-resolution Cobalt v1.4 desktop theme applied automatically on deployment.
 
-## Workspace Folders (`C:\CobaltManager`)
-- `Packages\` — Backup copy of the loaded `.lbax` file.
-- `Extracted\` — Unpacked database (`tweaks.db`), config, and wallpaper.
-- `Logs\` — Session execution log (`deploy_log_v1.3.txt`).
-- `Rollback\` — Recovery script (`Restore_Windows_Defaults.bat`).
+## Sequential Pipeline
+`[ 1. LOAD .LBAX ] -> [ 2. PRESET ] -> [ 3. CUSTOM TWEAKS (59) ] -> [ 4. TI DEPLOY ] -> [ 5. COMPLETE ]`
+
+## Workspace Layout (`C:\CobaltManager`)
+- `Packages\` — Backup copies of loaded `.lbax` playbook packages.
+- `Extracted\` — Unpacked database (`tweaks.db`), config (`playbook.cfg`), and 2K wallpaper.
+- `Logs\` — Timestamped session execution report (`deploy_log_v1.4.txt`).
+- `Rollback\` — One-click `Restore_Windows_Defaults.bat` recovery script.
 
 ## Quick Start
-1. Download `CobaltManager.exe` and `Cobalt_Playbook_v1.3.lbax`.
-2. Run `CobaltManager.exe` as Administrator and load the `.lbax` file.
-3. Choose a preset, adjust tweaks if needed, click **Deploy**, and reboot.
+1. Download `CobaltManager.exe` and `Cobalt_Playbook_v1.4.lbax` from the direct links above.
+2. Run `CobaltManager.exe` as Administrator and load `Cobalt_Playbook_v1.4.lbax`.
+3. Select your base preset, review individual tweaks in Step 3, click **Deploy**, and reboot.

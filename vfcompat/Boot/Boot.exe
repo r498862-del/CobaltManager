@@ -1,2111 +1,0 @@
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
-  1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-v 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
- 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-MZ       ÿÿ  ¸       @                                   ð   º ´	Í!¸LÍ!This program cannot be run in DOS mode.
-$       AÎžQ  ÍQ  ÍQ  ÍÇ©¡ÌV  ÍQ ¡Í  ÍÇ©£ÌB  ÍÇ©¥Ìr  ÍÇ©¤Ì  ÍÇ© ÌP  ÍÇ©¨ÌT  ÍÇ©_ÍP  ÍÇ©¢ÌP  ÍRichQ  Í                PE  L ÚõÂŸ        à !
-, ª   <       .      À           
-   
-               "‡  @A                   P¹  3   (á  P    ð  ˜           Þ  h,     	   *  p                           ð  @            à                            .text   ƒ©      ª                    `.data   à   À      ®              @  À.idata  Ê    à      ¼              @  @.rsrc   ˜   ð      Ä              @  @.reloc  	      
-   Ô              @  B                                                                                                                                                                                                                                                                                                                                                øÌ HÍ  M € ÀV p~ 0€ P €        x    ¨ 	   Ô 
-        ˜    Ä    ô        D    |    ¤    Ü        <    `     Ä !   ø "   ð x   Œ y   œ z   ¬ ü   ¼ ÿ   À  ) ´) Ì) à) Ä                                                            Ç À*     á     Ü     u            `                                                    Ü*                      á                     pq à§                     €.   .    .   €3    4   °5   D   `E   ÐK   `L   àL    M   ÀV   P^   `^   Àl  pq   @|   p~   0€   À€   P   €    ™   à§   @«     Pà   Tà   Xà    K E R N E L B A S E . D L L     EncodePointer   DecodePointer   FlsAlloc    FlsGetValue FlsSetValue FlsFree bad exception       a p i - m s - w i n - c o r e - g u a r d - l 1 - 1 - 0 . d l l     GuardCheckLongJumpTarget      À
-         À       –  À         À       Ž  À         À         À       ‘  À       ’  À       “  À       k e r n e l 3 2 . d l l     GetModuleHandleExW  m s c o r e e . d l l   CorExitProcess      ¤  `‚y‚!       ¦ß      ¡¥      Ÿàü    @~€ü    ¨  Á£Ú£                        þ      @þ      µ  Á£Ú£                        þ      Aþ      ¶  Ï¢ä¢ å¢è¢[                 þ      @~¡þ    Q  QÚ^Ú  _ÚjÚ2                 ÓØÞàù  1~þ                         ÿ   ÿ   ÿ   ÿ   C   Unknown exception   csmà               “        R6002
-- floating point support not loaded
-    R6008
-- not enough space for arguments
-   R6009
-- not enough space for environment
- 
-This application has requested the Runtime to terminate it in an unusual way.
-Please contact the application's support team for more information.
-   R6016
-- not enough space for thread data
- R6017
-- unexpected multithread lock error
-    R6018
-- unexpected heap error
-    R6019
-- unable to open console device
-    R6024
-- not enough space for _onexit/atexit table
-    R6025
-- pure virtual function call
-   R6026
-- not enough space for stdio initialization
-    R6027
-- not enough space for lowio initialization
-    R6028
-- unable to initialize heap
-    R6030
-- CRT not initialized
-      R6031
-- Attempt to initialize the CRT more than once.
-This indicates a bug in your application.
-  R6032
-- not enough space for locale information
-  R6033
-- Attempt to use MSIL code from this assembly during native code initialization
-This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
-  R6034
-An application has made an attempt to load the C runtime library incorrectly.
-Please contact the application's support team for more information.
-  DOMAIN error
-  SING error
-    TLOSS error
-   
-  runtime error   Runtime Error!
-
-Program:    <program name unknown>  
-
-  Microsoft Visual C++ Runtime Library                               
-      	                	      
-       
-            
-               
-               !   
-   5      A   
-   C      P      R   
-   S   
-   W      Y   
-   l   
-   m       p      r   	         €   
-      
-   ‚   	   ƒ      „   
-   ‘   )   ž   
-   ¡      ¤   
-   §   
-   ·      Î      ×   
-         Invalid parameter passed to C runtime function.
-vvvv

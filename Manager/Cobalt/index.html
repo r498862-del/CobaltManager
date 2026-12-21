@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CobaltOS & CobaltManager v1.5 — Strip Windows Bloat. Unlock Pure FPS.</title>
+<style>
+  :root {
+    --bg: #040916;
+    --glass: rgba(16, 30, 62, 0.65);
+    --specular: rgba(165, 225, 255, 0.35);
+    --border: rgba(96, 175, 255, 0.25);
+    --cyan: #38bdf8;
+    --ios-blue: #0a84ff;
+    --gold: #facc15;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+  }
+  body.theme-obsidian { --bg: #08090e; --glass: rgba(24, 27, 38, 0.72); --cyan: #60a5fa; }
+  body.theme-arctic { --bg: #05101c; --glass: rgba(16, 40, 66, 0.68); --cyan: #22d3ee; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  body { background: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.55; }
+  #oceanCanvas { position: fixed; inset: 0; z-index: -1; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  .liquid-glass {
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-top: 1px solid var(--specular);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+  }
+
+  header {
+    display: flex; justify-content: space-between; align-items: center; padding: 14px 22px; margin-top: 18px;
+    border-radius: 999px; position: sticky; top: 18px; z-index: 20;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 900; letter-spacing: -0.3px; }
+  .logo-pill { font-size: 0.75rem; padding: 3px 10px; border-radius: 999px; background: rgba(10, 132, 255, 0.25); border: 1px solid var(--cyan); color: #bae6fd; font-weight: 700; }
+  .nav-controls { display: flex; gap: 8px; align-items: center; }
+  .pill-btn {
+    background: rgba(255, 255, 255, 0.07); border: 1px solid var(--border); color: var(--text);
+    padding: 7px 14px; border-radius: 999px; font-weight: 600; font-size: 0.85rem; cursor: pointer; transition: 0.2s; text-decoration: none;
+  }
+  .pill-btn:hover { background: rgba(255, 255, 255, 0.15); border-color: var(--specular); }
+
+  .hero { text-align: center; padding: 76px 0 52px; }
+  .eyebrow {
+    display: inline-block; padding: 6px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+    color: #bae6fd; margin-bottom: 20px; letter-spacing: 0.5px;
+  }
+  h1 {
+    font-size: clamp(2.5rem, 5.5vw, 4.2rem); font-weight: 900; line-height: 1.06; letter-spacing: -1.2px; margin-bottom: 18px;
+    background: linear-gradient(180deg, #ffffff 30%, #7dd3fc 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .hero p { max-width: 700px; margin: 0 auto 36px; color: var(--muted); font-size: 1.14rem; }
+  .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; border-radius: 999px;
+    font-weight: 700; font-size: 0.98rem; text-decoration: none; transition: 0.25s;
+  }
+  .btn-ios { background: var(--ios-blue); color: #fff; border-top: 1px solid rgba(255,255,255,0.45); box-shadow: 0 10px 28px rgba(10, 132, 255, 0.4); }
+  .btn-ios:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 36px rgba(10, 132, 255, 0.6); }
+  .btn-glass { color: #fff; }
+  .btn-glass:hover { transform: translateY(-2px); border-color: var(--specular); }
+  .btn-pro { background: linear-gradient(135deg, #eab308, #ca8a04); color: #090d16; border-top: 1px solid #fef08a; box-shadow: 0 10px 28px rgba(234, 179, 8, 0.35); }
+  .btn-pro:hover { transform: translateY(-2px) scale(1.02); }
+
+  .sec-title { text-align: center; font-size: 2rem; font-weight: 800; letter-spacing: -0.5px; margin: 56px 0 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+  .card { border-radius: 26px; padding: 28px; transition: 0.25s; }
+  .card:hover { transform: translateY(-4px); border-color: var(--specular); }
+  .card h3 { color: #fff; margin-bottom: 10px; font-size: 1.18rem; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+
+  .pro-card { text-align: center; }
+  .pro-tag { color: var(--gold); font-size: 0.82rem; font-weight: 800; letter-spacing: 0.8px; }
+  .price { font-size: 2.5rem; font-weight: 800; color: #fff; margin: 10px 0; letter-spacing: -1px; }
+
+  footer {
+    text-align: center; padding: 24px; border-radius: 24px; color: var(--muted); font-size: 0.9rem; margin: 64px 0 28px;
+  }
+  footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+<canvas id="oceanCanvas"></canvas>
+
+<div class="wrap">
+  <header class="liquid-glass">
+    <div class="logo">CobaltOS <span class="logo-pill">v1.5</span></div>
+    <div class="nav-controls">
+      <button class="pill-btn" onclick="cycleTheme()">Theme</button>
+      <button class="pill-btn" onclick="switchLang()">EN / RU</button>
+      <a class="pill-btn" href="https://boosty.to" target="_blank" style="color:var(--gold);border-color:rgba(250,204,21,0.45);">👑 PRO Pass</a>
+      <a class="pill-btn" href="https://github.com" target="_blank">GitHub</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow liquid-glass">COBALTOS & COBALTMANAGER v1.5 • TRUSTEDINSTALLER ENGINE</div>
+    <h1 data-en="Screw Stock Windows. Install CobaltOS." data-ru="К чёрту стоковую Windows. Ставь CobaltOS.">Screw Stock Windows. Install CobaltOS.</h1>
+    <p data-en="Stop letting background telemetry, bloated services, and input lag bottleneck your hardware. Deploy the CobaltOS Playbook with 59 kernel tweaks, MSI interrupt mode, and zero-latency scheduling."
+       data-ru="Хватит терпеть фоновую телеметрию, тяжёлые службы и высокий Input Lag. Разверни Playbook CobaltOS с 59 твиками ядра, MSI-режимом GPU и USB и минимальной задержкой ввода.">
+      Stop letting background telemetry, bloated services, and input lag bottleneck your hardware. Deploy the CobaltOS Playbook with 59 kernel tweaks, MSI interrupt mode, and zero-latency scheduling.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-ios" href="https://github.com"
+         data-en="⬇ Download CobaltManager.exe (v1.5)" data-ru="⬇ Скачать CobaltManager.exe (v1.5)">⬇ Download CobaltManager.exe (v1.5)</a>
+      <a class="btn btn-glass liquid-glass" href="https://github.com"
+         data-en="📦 Download CobaltOS Playbook (.lbax)" data-ru="📦 Скачать Playbook CobaltOS (.lbax)">📦 Download CobaltOS Playbook (.lbax)</a>
+      <a class="btn btn-pro" href="https://boosty.to" target="_blank"
+         data-en="👑 Unlock CobaltOS PRO" data-ru="👑 Купить CobaltOS PRO">👑 Unlock CobaltOS PRO</a>
+    </div>
+  </section>
+
+  <h2 class="sec-title" data-en="CobaltOS PRO Pass" data-ru="Подписка CobaltOS PRO Pass">CobaltOS PRO Pass</h2>
+  <div class="grid">
+    <div class="card pro-card liquid-glass">
+      <div class="pro-tag">1 MONTH</div>
+      <div class="price">$1.99</div>
+      <p data-en="30 days access to Esports Pro preset, MSI Mode & all 59 kernel tweaks." data-ru="30 дней доступа к профилю Esports Pro, MSI Mode и всем 59 твикам ядра.">30 days access to Esports Pro preset, MSI Mode & all 59 kernel tweaks.</p>
+      <br><a class="btn btn-pro" href="https://boosty.to" target="_blank">Continue on Boosty</a>
+    </div>
+    <div class="card pro-card liquid-glass">
+      <div class="pro-tag">6 MONTHS • POPULAR</div>
+      <div class="price">$3.33</div>
+      <p data-en="180 days full PRO unlock with priority updates and 2K CobaltOS themes." data-ru="180 дней полного доступа PRO с обновлениями и 2K-темами CobaltOS.">180 days full PRO unlock with priority updates and 2K CobaltOS themes.</p>
+      <br><a class="btn btn-pro" href="https://boosty.to" target="_blank">Continue on Boosty</a>
+    </div>
+    <div class="card pro-card liquid-glass">
+      <div class="pro-tag">1 YEAR • BEST VALUE</div>
+      <div class="price">$9.99</div>
+      <p data-en="365 days maximum value access to all tournament optimizations." data-ru="365 дней максимального доступа ко всем турнирным оптимизациям.">365 days maximum value access to all tournament optimizations.</p>
+      <br><a class="btn btn-pro" href="https://boosty.to" target="_blank">Continue on Boosty</a>
+    </div>
+  </div>
+
+  <footer class="liquid-glass">
+    CobaltOS & CobaltManager v1.5 • <a href="https://github.com" target="_blank">GitHub</a> • <a href="https://boosty.to" target="_blank">Boosty PRO Store</a>
+  </footer>
+</div>
+
+<script>
+const canvas = document.getElementById('oceanCanvas');
+const ctx = canvas.getContext('2d');
+let w, h, t = 0;
+
+function resize() { w = canvas.width = innerWidth; h = canvas.height = innerHeight; }
+window.onresize = resize; resize();
+
+function drawSmoothOcean() {
+  const bg = getComputedStyle(document.body).getPropertyValue('--bg').trim();
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, w, h);
+
+  const layers = 11;
+  const horizonY = h * 0.34;
+
+  for (let L = 0; L < layers; L++) {
+    const depth = L / (layers - 1);
+    const persp = depth * depth;
+    const baseY = horizonY + persp * (h - horizonY + 50);
+    const dir = (L % 2 === 0) ? 1 : -0.8;
+    const phase = L * 1.25;
+    const amp = 6 + persp * 30;
+
+    const grad = ctx.createLinearGradient(0, baseY - amp, 0, h);
+    grad.addColorStop(0, `rgba(56, 189, 248, ${0.06 + depth * 0.15})`);
+    grad.addColorStop(0.25, `rgba(10, 132, 255, ${0.14 + depth * 0.26})`);
+    grad.addColorStop(1, `rgba(4, 11, 28, ${0.72 + depth * 0.28})`);
+
+    ctx.beginPath();
+    ctx.moveTo(0, h);
+    for (let x = 0; x <= w + 16; x += 16) {
+      const u = x / w;
+      const w1 = Math.sin(u * 7.0 + t * dir + phase);
+      const w2 = Math.sin(u * 14.5 - t * 1.35 * dir + phase * 1.6) * 0.4;
+      const w3 = Math.cos(u * 25.0 + t * 2.0 + phase * 0.5) * 0.15;
+      const y = baseY + (w1 + w2 + w3) * amp;
+      ctx.lineTo(x, y);
+    }
+    ctx.lineTo(w, h);
+    ctx.closePath();
+    ctx.fillStyle = grad;
+    ctx.fill();
+
+    ctx.beginPath();
+    for (let x = 0; x <= w + 16; x += 16) {
+      const u = x / w;
+      const w1 = Math.sin(u * 7.0 + t * dir + phase);
+      const w2 = Math.sin(u * 14.5 - t * 1.35 * dir + phase * 1.6) * 0.4;
+      const w3 = Math.cos(u * 25.0 + t * 2.0 + phase * 0.5) * 0.15;
+      const y = baseY + (w1 + w2 + w3) * amp;
+      if (x === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = `rgba(165, 225, 255, ${0.08 + depth * 0.24})`;
+    ctx.lineWidth = depth > 0.65 ? 2 : 1;
+    ctx.stroke();
+  }
+
+  t += 0.022;
+  requestAnimationFrame(drawSmoothOcean);
+}
+drawSmoothOcean();
+
+let en = true, themeIdx = 0;
+function switchLang() {
+  en = !en;
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = en ? el.getAttribute('data-en') : el.getAttribute('data-ru');
+  });
+}
+function cycleTheme() {
+  themeIdx = (themeIdx + 1) % 3;
+  document.body.className = themeIdx === 1 ? 'theme-obsidian' : (themeIdx === 2 ? 'theme-arctic' : '');
+}
+</script>
+</body>
+</html>

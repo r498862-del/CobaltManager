@@ -1,28 +1,21 @@
-# CobaltManager v1.4
+# CobaltManager v1.5
 
-Native C++20/Win32 kernel optimization engine and dynamic `.lbax` playbook deployer for Windows 10 and Windows 11 (including 26H2).
+Native C++20/Win32 kernel optimization engine and dynamic `.lbax` playbook deployer with PRO tier features for Windows 10 and Windows 11.
 
-## Downloads
-- **Application**: [CobaltManager.exe (Release CBL1.4version)](https://github.com/r498862-del/CobaltManager/releases/tag/CBL1.3version)
-- **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com/r498862-del/CobaltManager/releases/tag/Cobalt_Playbook.lbax)
-- **Website**: [Official Project Page](https://symphonious-blini-e7e6da.netlify.app/)
+## Downloads & PRO License
+- **Application**: [CobaltManager.exe (v1.5)](https://github.com)
+- **Playbook Package**: [Cobalt_Playbook_v1.4.lbax (59 Tweaks + 2K Theme)](https://github.com)
+- **Get PRO Subscription Key**: [Official Boosty Store](https://boosty.to/hopsyfaq)
+- **Website**: [Project Page](https://github.io)
 
-## What's New in v1.4
-- **UI Settings Panel (`⚙`)**: Top-left settings menu allowing instant theme switching (**Cobalt**, **Obsidian**, **Arctic**) and toggling 60 FPS animations and stage transitions.
-- **59 Kernel & Esports Optimizations**: Expanded `.lbax` database adding PCIe GPU & USB xHCI MSI Mode, `GlobalTimerResolutionRequests=1` (0.5ms–1.0ms timer), `CSRSS` High Priority, `C-States` disable, and `LLMNR`/`NetBIOS` removal.
-- **Authentic Esports Pro Profile**: `01. ESPORTS PRO (FACEIT / LAN)` selectively applies tournament-safe tweaks while preserving compatibility with kernel anti-cheats (FACEIT AC / Vanguard).
-- **2K Playbook Wallpaper (`2560×1440`)**: Embedded high-resolution Cobalt v1.4 desktop theme applied automatically on deployment.
-
-## Sequential Pipeline
-`[ 1. LOAD .LBAX ] -> [ 2. PRESET ] -> [ 3. CUSTOM TWEAKS (59) ] -> [ 4. TI DEPLOY ] -> [ 5. COMPLETE ]`
-
-## Workspace Layout (`C:\CobaltManager`)
-- `Packages\` — Backup copies of loaded `.lbax` playbook packages.
-- `Extracted\` — Unpacked database (`tweaks.db`), config (`playbook.cfg`), and 2K wallpaper.
-- `Logs\` — Timestamped session execution report (`deploy_log_v1.4.txt`).
-- `Rollback\` — One-click `Restore_Windows_Defaults.bat` recovery script.
+## What's New in v1.5
+- **CobaltManager PRO Subscription System (`👑`)**: Top-right subscription manager with instant license key activation (`Ctrl+V`) and HWID binding.
+- **PRO Tier Unlocks**: Unlocks the tournament-grade **01. ESPORTS PRO (FACEIT / LAN)** preset and elite kernel tweaks (PCIe GPU & USB xHCI MSI Mode, `0.5ms` GlobalTimerResolutionRequests, `CSRSS` High Priority, `C-States` disable).
+- **UI Settings & Themes (`⚙`)**: Top-left settings menu for switching between **Cobalt**, **Obsidian**, and **Arctic** themes and toggling 60 FPS animations.
 
 ## Quick Start
-1. Download `CobaltManager.exe` and `Cobalt_Playbook_v1.4.lbax` from the direct links above.
-2. Run `CobaltManager.exe` as Administrator and load `Cobalt_Playbook_v1.4.lbax`.
-3. Select your base preset, review individual tweaks in Step 3, click **Deploy**, and reboot.
+1. Download `CobaltManager.exe` and `Cobalt_Playbook_v1.4.lbax`.
+2. Run `CobaltManager.exe` as Administrator and load the `.lbax` file.
+3. *(Optional)* Purchase a PRO key on [Boosty](https://boosty.to/hopsyfaq) and activate it via the **👑 UPGRADE PRO** button.
+4. Select your preset, review tweaks, click **Deploy**, and reboot.
+
